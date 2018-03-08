@@ -2,63 +2,29 @@
 
 le PoGoBot est un bot python à destination d'une communauté pokémon qui envisage de s'organiser à travers un server discord. ce dernier permet de gérer les raid de leur création à leur destruction et les membres lors de leur arrivé sur le serveur. Le pilotage du PoGoBot se fait par le bia de commande à taper directement dans les salons discord.  
   
-les commandes de gestions de joueur n'ont déjà plus de secrets pour vous ? allez directement à la [gestion des raid](gestion_raid)  
-vous avez fait fausse route ? revenir à [home](home)
+[allez à gestion des raid](gestion_raid)/[revenir à home](home)
 
-> :warning: prenez gardes certaines commande ne peuvent pas être taper dans n'importe quel salon. 
+> :warning: prenez gardes certaines commande ne peuvent pas être taper dans n'importe quel salon  
+> :warning: sauf mention contraire les commandes tapé par les utilisateurs seront retirés par le bot 
 
 ## Verifier que le PoGoBot fonctionne  
 Dans n'importe quel salon, tapez la commande **`cookie`** le PoGoBot doit vous répondre par **`[nbCookie] 🍪`** 
 si rien ne s'affiche envoyez un message à l'administrateur du salon  
 
-## gestion des raid 
-### creer un raid 
-#### creer un raid déjà éclos 
-placez vous dans le salon **`#raid`** tapez la commande **`add [pokeName] [heure_de_fin => hh:mm] [lieu]`**  
-le Bot va creer un embed dans le salon décrivant les principales carractéristiques du Raid. 
-Le bot va créer un nouveau salon **`#[id]_[pokemonName]_[nbParticipant]`** avec ce même embed épinglé.
-#### creer un raid pas encore éclos 
-placez vous dans le salon`#raid` tapez la commande **`add T[lvlRaid] [heure_d'eclosion => hh:mm] [lieu]`**  
-le Bot va creer un embed dans le salon décrivant les principales carractéristiques du Raid. 
-Le bot va créer un nouveau salon **`#[id]_T[lvlRaid]_[nbParticipant]`** avec ce même embed épinglé.  
- 
-> :warning: la personne qui a créer le salon se voit attribué le rôle de capitaine et bénéficiera de privilèges particuliers
+## ajouter mon équipe 
+Pour recevoir les privilèges définie pour votre équipe -*notament l'accès au salon de discussion privé*- l'utilisateur doit se voir attribuer le rôle correspondant à sa team.  
+dans le salon **`#accueil`** tapez la commande **'team [maTeam]`**  
+Le bot vous retirera tous les privilèges de votre team initiale pour les remplacer par ceux de la nouvelle. Cette modification
 
-> :warning: A la création aucune heure de lancement n'est programmée il faudra la rajouter après concertation 
+> :warning: vous serez sans équipe pedant 24h pour décourager les espions
+> :warning: l'administrateur recevra un mail de log pour savoir qui a changé de team. Ne vous faite pas bannir pour rien :wink:
 
-> :warning: soyez prescris, les informations renseignées ici ne seront pas modifiables
+## changer mon niveau
+Dans votre pseudo il est recommander de mettre votre pseudo sous la forme **[mon_pseudo] ([lvl])**.  
+Si vous exécutez la commande *'lvl [mon_lvl]`* ce dernier sera ajouter à votre pseudo 
 
-### faire éclore un oeuf 
-se placer dans le salon **`#[id]_T[lvlRaid]-[nbParticipant]`** et taper la commande **`edit [pokeName]`**    
-Le PoGoBot va editer le raid en remplaçant toutes occurrences dans le server de _*T[lvlRaid]*_ par le nom du pokemon  
-Dans les embed, l'heure d'éclosion est remplacé par l'heure de fin  
+> Cette commande permet aussi de le modifier si vous gagnez un niveau !
 
-### annoncer participation 
-#### pour moi 
-* écrire dans le salon **`#[id]_[pokemonName]_[nbParticipant]`** la commande **`in`**
-* réagir avec l'emoji par défaut (👌)
-le nombre de participant sera mis à jours dans le nom du salon et le embed. de plus le surnom de tous les participants apparait en bas du dit embed
-
-#### pour les autre 
-écrire dans le salon **`#[id]_[pokemonName]_[nbParticipant]`** la commande **`dispo @[surnon/nom]`**
-
-> :warning: si la personne que vous voulez ajouter ne fait pas (encore) parti des membres du server discord alors refaites la commande  in autant de fois que de personne à rajouter
-
-### retirer participation 
-#### pour moi 
-* écrire dans le salon **`#[id]_[pokemonName]_[nbParticipant]`** la commande **`out`**
-* enlever la reaction avec l'emoji par défaut (👌)
-le nombre de participant sera mis à jours dans le nom du salon et le embed. de plus le surnom sera retiré de la liste des participants en bas du dit embed
-
-#### pour les autre 
-écrire dans le salon **`#[id]_[pokemonName]_[nbParticipant]`** la commande plus **`dispo @[surnon/nom]`**
-
-> :warning: si la personne que vous voulez retirer ne fait pas (encore) parti des membres du server discord alors refaites la commande out autant de fois que de personne à rajouter
-
-### decider de l'heure de lancement 
-écrire dans le salon `#[id]_[pokemonName]_[nbParticipant]` la commande `launch [hh:mm]`
-toutes les occurrences à l'heure de lancement du raid dans le server seront modifiées.
-> :warning: pour l'instant tout le monde à accès à cette commande merci de ne pas en abusé et d'attendre le consensus du plus grand nombre
-> :warning: l'heure de lancement doit impérativement être entre maintenant et a fin du raid
-
+***
+[allez à gestion des raid](gestion_raid)/[revenir à home](home)
  
