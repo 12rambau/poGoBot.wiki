@@ -34,7 +34,7 @@ Dans les embed, l'heure d'éclosion est remplacé par l'heure de fin
 le nombre de participant sera mis à jours dans le nom du salon et le embed. de plus le surnom de tous les participants apparait en bas du dit embed
 
 ### pour les autre 
-écrire dans le salon **`#[id]_[pokemonName]_[nbParticipant]`** la commande **`dispo @[surnon/nom]`**.Cette commande n'est pas supprimé pour savoir qui vous a ajouter.
+écrire dans le salon **`#[id]_[pokemonName]_[nbParticipant]`** la commande **`dispo @[surnon/nom]`**.Cette commande n'est pas supprimé pour savoir qui vous a ajouté.
 
 > :warning: si la personne que vous voulez ajouter ne fait pas (encore) parti des membres du server discord alors refaites la commande  in autant de fois que de personne à rajouter
 
