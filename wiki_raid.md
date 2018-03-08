@@ -2,6 +2,7 @@
 
 le PoGoBot est un bot python à destination d'une communauté pokémon qui envisage de s'organiser à travers un server discord. ce dernier permet de gérer les raid de leur création à leur destruction et les membres lors de leur arrivé sur le serveur. Le pilotage du PoGoBot se fait par le bia de commande à taper directement dans les salons discord.  
 > :warning: prenez gardes certaines commande ne peuvent pas être taper dans n'importe quel salon.  
+> :warning: sauf mention contraire les commandes tapé par les utilisateurs seront retirés par le bot    
    
 [retour home](home)/[retour gestion_membre](wiki_user)
 
