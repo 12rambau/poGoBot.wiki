@@ -16,7 +16,7 @@ Pour recevoir les privilèges définie pour votre équipe -*notament l'accès au
 dans le salon **`#accueil`** tapez la commande **`team [maTeam]`**  
 Le bot vous retirera tous les privilèges de votre team initiale pour les remplacer par ceux de la nouvelle. Cette modification
 
-> :warning: vous serez sans équipe pedant 24h pour décourager les espions  
+> :warning: vous serez sans équipe pedant 1h pour décourager les espions  
 > :warning: l'administrateur recevra un mail de log pour savoir qui a changé de team. Ne vous faite pas bannir pour rien :wink:
 
 ## changer mon niveau
