@@ -13,7 +13,7 @@ si rien ne s'affiche envoyez un message à l'administrateur du salon
 
 ## ajouter mon équipe 
 Pour recevoir les privilèges définie pour votre équipe -*notament l'accès au salon de discussion privé*- l'utilisateur doit se voir attribuer le rôle correspondant à sa team.  
-dans le salon **`#accueil`** tapez la commande **'team [maTeam]`**  
+dans le salon **`#accueil`** tapez la commande **`team [maTeam]`**  
 Le bot vous retirera tous les privilèges de votre team initiale pour les remplacer par ceux de la nouvelle. Cette modification
 
 > :warning: vous serez sans équipe pedant 24h pour décourager les espions  
@@ -21,7 +21,7 @@ Le bot vous retirera tous les privilèges de votre team initiale pour les rempla
 
 ## changer mon niveau
 Dans votre pseudo il est recommander de mettre votre pseudo sous la forme **[mon_pseudo] ([lvl])**.  
-Si vous exécutez la commande *'lvl [mon_lvl]`* ce dernier sera ajouter à votre pseudo 
+Si vous exécutez la commande *`lvl [mon_lvl]`* ce dernier sera ajouter à votre pseudo 
 
 > Cette commande permet aussi de le modifier si vous gagnez un niveau !
 
