@@ -4,7 +4,7 @@ le PoGoBot est un bot python à destination d'une communauté pokémon qui envis
 > :warning: prenez gardes certaines commande ne peuvent pas être taper dans n'importe quel salon.  
 > :warning: sauf mention contraire les commandes tapé par les utilisateurs seront retirés par le bot    
 
-[retour home](home)/[retour gestion_membre](user/user)
+[retour home](home)/[retour gestion_membre](user)
 
 ## creer un raid
 ### creer un raid déjà éclos
@@ -69,4 +69,4 @@ avant                          | apres
 
 
 ***
-[retour home](home)/[retour gestion_membre](user/user)  
+[retour home](home)/[retour gestion_membre](user)  
