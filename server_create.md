@@ -7,14 +7,14 @@ La première étape consiste évidement à creer votre serveur discord. Ce derni
 évidement la première étape est de se creer un compte sur discord. pour ça je vous invite à vou srendre directement sur leur [page](https://discordapp.com/login) et de vous creer un compte.
 
 on va ensuite creer un server depuis cette [page](https://discordapp.com/channels/@me) en cliquant sur le bouton `+`
-![landing_page](image/server_create/landing_page.png)
+![landing_page](landing_page.png)
 
 - choisissez **creer un serveur**
 Ce serveur sera le pilier de votre communauté, choisissez son nom avec soin et metez une photo de là ou vous habitez.
 Ne vous trompez pas dans la selection de la région.
-![creer_server](image/server_create/creer_server.png)
+![creer_server](creer_server.png)
 
-votre server est alors bien vide mais nous allons le peupler de salons qui seront le minimum vital pour le bon fonctionnement du server. ![empty_server](image/server_create/empty_server.png)
+votre server est alors bien vide mais nous allons le peupler de salons qui seront le minimum vital pour le bon fonctionnement du server. ![empty_server](empty_server.png)
 
 
 ## creation des rôles
@@ -38,7 +38,7 @@ Ils héritent des mêmes privilèges que le rôle @everyone.
 je vous invite à leur attribuer leur couleurs respectives pour plus de simplicité dans la lecture des membres de votre discord
 
 voilà un aperçut de ce à quoi doit ressemblé votre liste de rôle.
-![rôle_list](image/server_create/rôle_list.png)
+![rôle_list](rôle_list.png)
 > :warning: l'ordre au sein de cette liste definit l'ordre de priorité.   
 
 > :warning: si vous n'avez pas le même ordre vous pouvez en changer en déplaçant les @modo au dessus des team (un simple drag'n'drop suffit)
@@ -48,7 +48,7 @@ voilà un aperçut de ce à quoi doit ressemblé votre liste de rôle.
 ### admin
 Admin est un sous-salon dans lequel on placera les salons de gestion des bots
 il se présente comme suit et possede des restrictions fortes. seul les bots et les admins seront autorisé à écrire dans ces salons.
-[admin_permission](image/server_create/admin_permission.png)
+![admin_permission](admin_permission.png)
 ### raid
 raid est le salon le plus important. il vous permettra de gerer et de visualiser tous les raids en cours.
 tous les joueurs doivent pouvoir écrire dans ce salon.
@@ -72,11 +72,11 @@ dans un sous salon `team` vous creerez 3 salons privés qui permettront aux memb
 
 Ces salon seront des salons privé. reglez donc la confidentialité de chacun à un rôle uniquement en lecture et en écriture. L'exemple suivant montre le paramettrage du salon `sagesse`. faites de même pour les 2 autres couleurs
 
-[sagesse_permission](image/server_create/sagesse_permission.png)
+![sagesse_permission](sagesse_permission.png)
 
 ## résumé
 à l'issu de ce montage votre server doit ressembler à ce dernier :
-[server_salons](image/server_create/server_salon.png)
+![server_salons](server_salon.png)
 
 
 on est tout bon on peut passer à la suite : [creation bot discord](admin/bot_create)
