@@ -39,4 +39,4 @@ retourner dans le menu de gestion de rôles (paramettres du serveur -> rôles) a
 
 ![new_roles](new_roles.png)
 
-on est tout bon on peut passer à la suite : [deploiement du code](admin/code_deploy)
+on est tout bon on peut passer à la suite : [deploiement du code](code_deploy)
