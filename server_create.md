@@ -38,7 +38,7 @@ Ils héritent des mêmes privilèges que le rôle @everyone.
 je vous invite à leur attribuer leur couleurs respectives pour plus de simplicité dans la lecture des membres de votre discord
 
 voilà un aperçut de ce à quoi doit ressemblé votre liste de rôle.
-![rôle_list](rôle_list.png)
+![role_list](role_list.png)
 > :warning: l'ordre au sein de cette liste definit l'ordre de priorité.   
 
 > :warning: si vous n'avez pas le même ordre vous pouvez en changer en déplaçant les @modo au dessus des team (un simple drag'n'drop suffit)
