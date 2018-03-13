@@ -6,4 +6,4 @@ Le PoGoBot est un bot Python à destination d'une communauté de joueurs de Pok�
 Pour utiliser le bot : [wiki_user](user)  
 Pour installer le bot sur le serveur Discord (admin) : [wiki_admin](admin)  
 
-Nous ne bénéficions pour l'instant pas de collaborateurs étrangers. Si un développeur se montre intéresse, qu'il n’hésite pas à me contacter via la section [issues](https://github.com/12rambau/poGoBot/issues)
+Nous ne bénéficions pour l'instant pas de collaborateurs étrangers. Si un développeur se montre intéresse, qu'il n’hésite pas à me contacter via la section [issues](https://github.com/12rambau/poGoBot/issues).
