@@ -4,7 +4,7 @@ Prérequis : Avoir un compte Discord [site](https://discordapp.com/login).
 
 ## Création du serveur source
 
-Depuis leur page, [page](https://discordapp.com/channels/@me) 
+Depuis leur [page](https://discordapp.com/channels/@me) 
 - cliquez sur le bouton `+`
 ![landing_page](landing_page.png)
 
@@ -53,30 +53,30 @@ Il faut également créer une seconde série de 3 rôles sans couleurs héritant
 
 Votre serveur Discord doit respecter une certaine structure pour fonctionner correctement avec le PoGoBot.
 
-### accueil
+### #accueil
 Un salon accueil doit être créer pour permettre la gestion des membres par le bot et servira d'accueil pour les nouveaux arrivants.  
 Copiez le message d'intro de cette [doc](prout) dans le salon #admin ou écrivez simplement le votre.
 
 > :warning: Si vous décidez d'écrire votre propre message d'info il devra tout de même commencer par !intro pour être envoyer par le bot à chaque nouvel arrivant.
 
-### admin
+### #admin
 Le salon admin regroupera des sous-salons pour la gestion des bots.
 Il se présente comme suit et possède des restrictions fortes. seul les bots et les admins seront autorisé à écrire dans ces salons.
 ![admin_permission](admin_permission.png)
 
-### raid
+### #raid
 Le salon raid est le plus important pour l'utilisation du bot. Il vous permettra de gérer et visualiser les raids en cours. Tous les joueurs doivent pouvoir écrire dans ce salon.
 
-### gymhuntr (facultatif)
+### #gymhuntr (facultatif)
 Pour l'instant le PoGoBot ne peut pas lire les informations du GymHuntrBot. Je vous suggère quand même de le créer car il est très pratique. Créez donc un salon gymHuntr où seul le gymhuntrbot peut écrire. Je vous invite à suivre les liens de ce forum pour l'installer : [forum reddit](https://www.reddit.com/r/pokemongodev/comments/6lrd0j/huntrbot_gymhuntrbot_free_discord_bots_for/).
 
-> :warning: N'oubliez pas de régler le GymhuntrBot sur votre localisation géographique avant de le mettre en marche
+> :warning: N'oubliez pas de régler le GymhuntrBot sur votre localisation géographique avant de le mettre en marche.
 
-### team
+### #team
 Le salon `team` regroupera 3 sous-salons privés qui permettront aux membres de chaque team respective de communiquer entre eux. Vous pouvez les appelez :
-- `bravoure`
-- `intuition`
-- `sagesse`
+- `#bravoure`
+- `#intuition`
+- `#sagesse`
 
 Réglez la confidentialité de chacun à un rôle uniquement en lecture et en écriture. 
 Voici un exemple avec le salon `sagesse`. 
