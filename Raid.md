@@ -46,7 +46,6 @@ ou * réagir avec l'emoji par défaut (👌)
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!dispo @[nom]`**
 
-<br>
 > :warning: Cette commande reste apparente pour permettre à la personne concernée de voir qui l'a ajouté. 
 > :warning: Si cette personne ne fait pas partie des membres du serveur Discord, faites une nouvelle fois la commande !in. 
 
