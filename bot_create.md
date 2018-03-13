@@ -4,7 +4,7 @@ Ici on va s'attarder sur la façon de créer un bot Discord et de l'ajouter sur 
 
 ## Création du bot
 
-RDVsur la page d'accueil de [Discord app](https://discordapp.com/developers/applications/me) pour gérer les applications Discord et appuyez sur créer app.
+RDV sur la page d'accueil de [Discord app](https://discordapp.com/developers/applications/me) pour gérer les applications Discord et appuyez sur créer app.
 ![app_empty](app_empty.png)
 
 Vous devez donner un nom à votre app pour le bot puisse s'adresser à vos utilisateurs sous ce nom. J'ai choisi d'appeler celui de l'exemple LokhlassBot et de mettre une image de mon pokemon préféré.
