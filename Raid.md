@@ -2,6 +2,7 @@
 
 Le PoGoBot est un bot Python à destination d'une communauté de joueurs de Pokémon Go pour faciliter l'organisation des raids sur un serveur Discord. <br>
 Le pilotage se fait par le biais de commandes à taper directement dans les salons du Discord.  
+> :warning: Toutes les commandes doivent commencer par un ! et ne doivent pas comporter de majuscules.
 
 [Retour home](home)/[Retour gestion_membres](user)
 
