@@ -86,4 +86,4 @@ Si le bot vous répond par le nombre de cookie, il est alors parfaitement opéra
 
 > Pour de plus amples renseignements sur la gestion de l'horloge du dyno (car vous ne pourrez pas le laisser allumé toute la journée tous les jours, le plus simple est de le couper pendant la nuit) je vous invite à lire [cette page]()
 
-Pour découvrir toutes les fonctionnalités du bot [doc utilisateur](user.md)
+Pour découvrir toutes les fonctionnalités du bot : [doc utilisateur](user.md).
