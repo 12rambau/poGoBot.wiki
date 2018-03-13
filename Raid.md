@@ -66,7 +66,7 @@ Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la com
 ## Décider de l'heure de lancement
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
-**`launch [hh:mm]`**
+**`!launch [hh:mm]`**
 
 > :warning: Merci de ne pas abuser de cette commande et d'attendre le consensus du plus grand nombre. 
 > :warning: L'heure de lancement doit être cohérente par rapport à la fin du raid.
