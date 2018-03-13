@@ -11,7 +11,7 @@ Le pilotage se fait par le biais de commandes à taper directement dans les salo
 Dans le salon **#raid**, tapez la commande :<br>
 **`!add [pokemonName] [hh:mm (heure de fin)] [lieu]`**
  <br>
-Le bot va générer un nouveau salon **#[id]_[pokemonName]_[nbParticipants]** avec les caractéristiques du raid.
+Le bot va générer un nouveau salon **#[id]\_[pokemonName]\_[nbParticipants]** avec les caractéristiques du raid.
 
 ![add_raid](add_raid.png)
 
