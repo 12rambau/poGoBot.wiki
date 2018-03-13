@@ -6,7 +6,7 @@
 Dans n'importe quel salon, tapez la commande :<br>
 **`!cookie`** 
 <br>
-Le bot doit vous répondre par **`[nbCookies] 🍪`**, dans le cas contraire contacter l'administrateur du salon.  
+Le bot doit vous répondre par **[nbCookies] 🍪**, dans le cas contraire contacter l'administrateur du salon.  
 
 ## Renseigner ma team
 Pour recevoir les privilèges définie pour votre équipe -*notamment l'accès au salon de discussion privé*-, dans le salon **#accueil** tapez la commande :<br>
@@ -17,7 +17,7 @@ Pour recevoir les privilèges définie pour votre équipe -*notamment l'accès a
 ## Renseigner ou modifier mon niveau
 Il est recommandé de mettre votre pseudo sous la forme **[pseudo] ([level])**.  
 Tapez la commande :<br>
-*`!lvl [numero]`* 
+**`!lvl [numero]`** 
 
 ***
 [Allez à gestion_raids](raid)/[revenir à home](home)
