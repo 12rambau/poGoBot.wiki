@@ -46,7 +46,7 @@ ou * réagir avec l'emoji par défaut (👌)
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!dispo @[nom]`**
 
-> :warning: Cette commande reste apparente pour permettre à la personne concernée de voir qui l'a ajouté. 
+> :warning: Cette commande reste apparente pour permettre à la personne concernée de voir qui l'a ajouté.
 > :warning: Si cette personne ne fait pas partie des membres du serveur Discord, faites une nouvelle fois la commande !in. 
 
 ![dispo](dispo.png)
@@ -69,7 +69,7 @@ Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la com
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`launch [hh:mm]`**
 
-> :warning: Merci de ne pas abuser de cette commande et d'attendre le consensus du plus grand nombre.  
+> :warning: Merci de ne pas abuser de cette commande et d'attendre le consensus du plus grand nombre. 
 > :warning: L'heure de lancement doit être cohérente par rapport à la fin du raid.
 
 Avant                          | Après   
