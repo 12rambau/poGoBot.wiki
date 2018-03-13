@@ -31,19 +31,16 @@ Une fois l’œuf éclos, dans le salon généré **#[id]\_[pokemonName]\_[nbPar
 <br>
 Le bot va remplacer le niveau du raid par le nom du pokémon dévoilé et indique l'heure de fin du raid à la place de l'heure d'éclosion.
 
-<br>
 Avant                          | Après   
 ------------------------------ | ----------------   
 ![before_edit](before_edit.png)|![after_edit](after_edit.png)
 
-<br>
 ## Rejoindre le raid
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!in`**<br>
 ou * réagir avec l'emoji par défaut (👌)
 
-<br>
 ## Ajouter une autre personne
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
@@ -55,14 +52,12 @@ Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la com
 
 ![dispo](dispo.png)
 
-<br>
 ## Se retirer du raid
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!out`**<br>
 ou * retirer l'emoji par défaut (👌)
 
-<br>
 ## Retirer une autre personne
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
@@ -70,7 +65,6 @@ Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la com
 
 > :warning: Si cette personne ne fait pas partie des membres du serveur Discord, faites la commande !out. 
 
-<br>
 ## Décider de l'heure de lancement
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
@@ -79,7 +73,6 @@ Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la com
 > :warning: Merci de ne pas abuser de cette commande et d'attendre le consensus du plus grand nombre.  
 > :warning: L'heure de lancement doit être cohérente par rapport à la fin du raid.
 
-<br>
 Avant                          | Après   
 ------------------------------ | ----------------   
 ![before_launch](before_launch.png)|![after_launch](after_launch.png)
