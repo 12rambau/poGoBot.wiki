@@ -64,13 +64,13 @@ Pour l'instant le poGoBot ne peut pas lire les information du gymHuntrBot. Je vo
 
 > :warning: n'oubliez pas de regler le gymhuntrBot sur votre localisation géographique avant de le mettre en marche
 
-## accueil
+### accueil
 un salon accueil doit être creer pour permettre la gestion des membres par le bot. Il servira aussi de salon d'accueil pour les nouveaux arrivant.  
 Copiez le message d'intro de cette [doc](prout) dans le salon #admin ou écrivez simplement le votre.
 
 > :warning: si vous décidez d'écrire votre propre message d'info il devra tout de même commencer par !intro pour être envoyer par le bot à chaque nouvel arrivant
 
-## team
+### team
 dans un sous salon `team` vous creerez 3 salons privés qui permettront aux membres de chaque team de communiquer entre eux. nomez les comme bon vous semble. Il me parait toutefois judicieux de les nommer :
 - bravoure
 - intuition
