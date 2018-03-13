@@ -16,7 +16,7 @@ Vous recevrez les privilèges définis pour votre équipe, *notamment l'accès a
 
 > :warning: Si vous changez de team, vous serez sans équipe pendant 1h et l'administrateur en sera informé par mail. Ne vous faite pas bannir pour rien :wink:
 
-## Renseigner ou modifier mon niveau
+## Renseigner mon niveau
 Il est recommandé de mettre votre pseudo sous la forme **[pseudo] ([level])**.  
 Dans le salon **#accueil**, tapez la commande :<br>
 **`!lvl [numero]`** 
