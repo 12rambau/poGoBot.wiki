@@ -64,6 +64,8 @@ Le salon admin regroupera des sous-salons pour la gestion des bots.
 Il se présente comme suit et possède des restrictions fortes. seul les bots et les admins seront autorisé à écrire dans ces salons.
 ![admin_permission](admin_permission.png)
 
+A leur arrivé sur votre serveur, les utilisateurs vont recevoir un message les informant de son fonctionnement. ce message devra être un message épinglé dans le salon `#admin` et commencer par **`!intro`**. vous trouverez [ici](intro_server) un exemple de message à copier directement dans le salon.
+
 ### #raid
 Le salon raid est le plus important pour l'utilisation du bot. Il vous permettra de gérer et visualiser les raids en cours. Tous les joueurs doivent pouvoir écrire dans ce salon.
 
