@@ -29,7 +29,7 @@ Pour que le salon soit géré correctement je vous suggère fortement de creer u
 - gerer les messages
 
 ### équipes
-Pokemon Go s'articule autour de 3 équipes il conviendra donc de leur attribuer des rôles spécifiques. Nous allons donc creer 3 rôle dont les nom devront être :
+Pokemon Go s'articule autour de 3 équipes il conviendra donc de leur attribuer des rôles spécifiques. Nous allons donc creer 3 rôles dont les noms devront êtres :
 - bravoure
 - intuition
 - sagesse  
@@ -39,6 +39,12 @@ je vous invite à leur attribuer leur couleurs respectives pour plus de simplici
 
 voilà un aperçut de ce à quoi doit ressemblé votre liste de rôle.
 ![role_list](role_list.png)
+
+Pour l'instant nous avons besoin d'une seconde série de 3 rôle sans couleurs pour garder en mémoire les transferts lorsque le bot sera en veille. Créez donc 3 rôle héritant de @everyone avec ces 3 noms :
+- almost_bravoure
+- almost_sagesse
+- almost_intuition
+ 
 > :warning: l'ordre au sein de cette liste definit l'ordre de priorité.   
 
 > :warning: si vous n'avez pas le même ordre vous pouvez en changer en déplaçant les @modo au dessus des team (un simple drag'n'drop suffit)
