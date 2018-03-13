@@ -75,6 +75,9 @@ Avant                          | Après
 ------------------------------ | ----------------   
 ![before_launch](before_launch.png)|![after_launch](after_launch.png)
 
+## Annuler un raid
+Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
+**`!abort`**<br>
 
 ***
 [Retour home](home)/[Retour gestion_membres](user)  
