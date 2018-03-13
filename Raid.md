@@ -1,6 +1,6 @@
 # Gestion des raids avec PoGoBot
 
-Le PoGoBot est un bot Python à destination d'une communauté de joueurs de Pokémon Go pour faciliter l'organisation des raids sur un serveur Discord. 
+Le PoGoBot est un bot Python à destination d'une communauté de joueurs de Pokémon Go pour faciliter l'organisation des raids sur un serveur Discord. <br>
 Le pilotage se fait par le biais de commandes à taper directement dans les salons du Discord.  
 
 [retour home](home)/[retour gestion_membre](user)
@@ -31,7 +31,7 @@ Une fois l'oeuf éclos, dans le salon généré **`#[id]_T[lvlRaid]-[nbParticipa
 
 Le bot va remplacer le niveau du raid par le nom du pokémon dévoilé et indique l'heure de fin du raid à la place de l'heure d'éclosion.
 
-avant                          | apres   
+Avant                          | Après   
 ------------------------------ | ----------------   
 ![before_edit](before_edit.png)|![after_edit](after_edit.png)
 
