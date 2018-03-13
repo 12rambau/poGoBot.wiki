@@ -1,9 +1,9 @@
 ![POGODEV](https://github.com/pogodevorg/assets/blob/master/public/img/logo-github.png?raw=true)
-# Welcome to the poGoBot discord Wiki !
+# Welcome to the PoGoBot Discord Wiki !
 
-le PoGoBot est un bot python à destination d'une communauté pokémon qui envisage de s'organiser à travers un server discord. ce dernier permet de gérer les raid de leur création à leur destruction et les membres lors de leur arrivé sur le serveur. Le pilotage du PoGoBot se fait par le bia de commande à taper directement dans les salons discord.  
+Le PoGoBot est un bot Python à destination d'une communauté de joueurs de Pokémon Go pour faciliter l'organisation des raids sur un serveur Discord. Le pilotage se fait par le biais de commandes à taper directement dans les salons du Discord.
 
-Si vous êtes intéressé par l'utilisation du PoGoBot je vous invite à rejoindre la page [wiki_user](user)  
-Si vous êtes intéressé par l'installation du PoGoBot je vous invite à rejoindre la page [wiki_admin](admin)  
+Pour utiliser le bot : [wiki_user](user)  
+Pour installer le bot sur le serveur Discord (admin) : [wiki_admin](admin)  
 
-Nous ne bénéficions pour l'instant pas de colaborateur étrangés. Si un devellopeur se montre interessé, qu'il n'hesite pas me contacter via la section [issues](https://github.com/12rambau/poGoBot/issues)
+Nous ne bénéficions pour l'instant pas de collaborateurs étrangers. Si un développeur se montre intéresse, qu'il n’hésite pas à me contacter via la section [issues](https://github.com/12rambau/poGoBot/issues)
