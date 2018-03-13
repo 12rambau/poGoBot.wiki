@@ -22,9 +22,9 @@ Le bot ici n'est pour l'instant pas très agile puisqu'il n'a le droit de commun
 Dans le même menu de paramétrage utilisé précédemment, aller sur `Generate OAuth2 URL` pour lui attribuer les permissions (création de salon, changement de surnom, envoi de messages intempestifs...).
 - [x] `administrateur`.
 
-> Cocher la case `administrateur` doit griser toutes les autres.
+> Le fait de cocher cette case doit griser toutes les autres.
 
-> Si ce n'est pas fait automatiquement définir le scope. 
+> Si ce n'est pas fait automatiquement définir le scope : 
 > - [x] `bot`
 
 Je vous invite à présent à copier le lien généré dans la tuile ** application information ** et de le coller dans une nouvelle fenêtre.
@@ -39,4 +39,4 @@ Choisissez votre serveur dans le menu déroulant et une fois la validation captc
 
 ![new_roles](new_roles.png)
 
-Suite : [deploiement du code](code_deploy)
+Suite : [déploiement du code](code_deploy)
