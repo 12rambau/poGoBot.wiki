@@ -12,7 +12,7 @@ Le bot doit vous répondre par **[nbCookies] 🍪**, dans le cas contraire conta
 Dans le salon **#accueil**, tapez la commande :<br>
 **`!team [couleur]`**  
 <br>
-Vous recevrez les privilèges définis pour votre équipe, *notamment l'accès au salon de discussion privé*, d
+Vous recevrez les privilèges définis pour votre équipe, *notamment l'accès au salon de discussion privé*.
 
 > :warning: Si vous changez de team, vous serez sans équipe pendant 1h et l'administrateur en sera informé par mail. Ne vous faite pas bannir pour rien :wink:
 
