@@ -2,7 +2,8 @@
 
 le pogobot a besoin d'être relié à du code pour pouvir fonctionner. Nous verrons dans cette partie comment creer un compte de deploiement distant avec Horeku et copier le code depuis un répository github.
 
-## conection à un repertoire github
+## GitHub
+### conection à un repertoire github
 Si vous êtes en train de lire ce wiki c'est que vous avez atteint la page de github.
 Si ce n'est pas déjà le cas je vous invite à creer un compte utilisateur sur github
 selectionnez tout ce qui est gratuit est décrivez rapidement votre niveau en informatique
@@ -15,12 +16,13 @@ en haut à gauche vous trouverez un bouton `fork`
 vous avez du être rediriger vers une page tout à fait similaire mais dont le repository a changé de nom :
 au lieu de 12rambau/pogoBot vous êtes désormais sur [votre_nom_de_repo]/poGoBot. Pour les curieux vous avez maintenant une copie personnel (puisque c'est sur votre répo) de mon travail. Elle pourra être mise à jour en cas de nouvelle version.
 
-## creation d'un compte Heroku
+## Heroku
+### creation d'un compte Heroku
 Heroku est une plateforme de virtualisation qui va nous permettre de faire tourner notre bot quasiment toute la journée sans avoir à nous soucier de l'alimentation ou du fonctionnement d'un ordinateur personnel. commencez par vous creer un compte sur le [site officel d'Heroku](https://id.heroku.com/login)
 
 > si vous avez déjà un serveur et que vous compté lancé le bot python directement pas besoin de tenir compte des indications sur heroku
 
-## creation de l'app
+### creation de l'app
 
 nous boilà donc sur la page de lancement d'heroku
 ![heroku_start](heroku_start.png)
@@ -44,7 +46,7 @@ Pour le premier deploieemnt utilser le déploiement manuel mais toujours su la b
 ![manual_deploy](manual_deploy.png)
 sous la fenetre précédente va s'ouvrir un invite de commande qui va installer tutes les dépendances liées à notre projet et effectuer les verifications d'usage. si tout se passe comme prevu vous app doit être déployer sans encombre (si ce n'est pas le cas, merci de le rapporter sur les issues du projet en décrivant aussi fidelement que possible les operations qui vous ont mené à ce bug)
 
-## config values
+## config
 
 pour interagir avec vos utilisateurs, le code doit savoir quel bot lancer et sur quel server il se trouve.
 
