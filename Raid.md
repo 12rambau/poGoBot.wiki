@@ -20,13 +20,13 @@ Le bot va générer un nouveau salon **#[id]\_[pokemonName]\_[nbParticipants]** 
 Dans le salon **#raid**, tapez la commande :<br>
 **`!add T[niveauRaid] [hh:mm (heure éclosion)] [lieu]`**  
 <br>
-Le bot va générer un nouveau salon **#[id]_T[niveauRaid]_[nbParticipants]** avec les caractéristiques du raid.
+Le bot va générer un nouveau salon **#[id]\_[pokemonName]\_[nbParticipants]** avec les caractéristiques du raid.
 
 ![add_egg](add_egg.png)
 
 > :warning: La personne qui crée le raid se voit attribué le rôle de capitaine et bénéficiera de privilèges particuliers.
 
-Une fois l’œuf éclos, dans le salon généré **#[id]_T[lvlRaid]-[nbParticipants]** et tapez la commande :<br>
+Une fois l’œuf éclos, dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]** et tapez la commande :<br>
 **`!edit [pokeName]`**    
 <br>
 Le bot va remplacer le niveau du raid par le nom du pokémon dévoilé et indique l'heure de fin du raid à la place de l'heure d'éclosion.
@@ -37,13 +37,13 @@ Avant                          | Après
 
 ## Rejoindre le raid
 
-Dans le salon généré **#[id]_[pokemonName]_[nbParticipants]**, tapez la commande :<br>
+Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!in`**<br>
 ou * réagir avec l'emoji par défaut (👌)
 
 ## Ajouter une autre personne
 
-Dans le salon généré **#[id]_[pokemonName]_[nbParticipants]**, tapez la commande :<br>
+Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!dispo @[nom]`**
 
 > :warning: Cette commande reste apparente pour permettre à la personne concernée de voir qui l'a ajouté. 
@@ -52,18 +52,18 @@ Dans le salon généré **#[id]_[pokemonName]_[nbParticipants]**, tapez la comma
 ![dispo](dispo.png)
 
 ## Se retirer du raid
-Dans le salon généré **#[id]_[pokemonName]_[nbParticipants]**, tapez la commande :<br>
+Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!out`**<br>
 ou * retirer l'emoji par défaut (👌)
 
 ## Retirer une autre personne
-Dans le salon généré **#[id]_[pokemonName]_[nbParticipants]**, tapez la commande :<br>
+Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!plus dispo @[surnon/nom]`**. 
 
 > :warning: Si cette personne ne fait pas partie des membres du serveur Discord, faites la commande !out. 
 
 ## Décider de l'heure de lancement
-Dans le salon généré **#[id]_[pokemonName]_[nbParticipants]**, tapez la commande :<br>
+Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`launch [hh:mm]`**
 
 > :warning: Merci de ne pas abuser de cette commande et d'attendre le consensus du plus grand nombre.  
