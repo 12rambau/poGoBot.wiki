@@ -1,11 +1,10 @@
-# Construction de votre propre server discord équipé du PoGoBot
+# Installation du PoGoBot sur le serveur Discord
 
-Dans ce wiki, nous verrons pas à pas les étpes de conception d'un bot pour une communauté  discord Pokémon. l'installaion ne necessite pas de compétences particulière en informatique, seulement du bon sens et de bien respecter chaquune des étapes indiqués ici.
+Pour installer le bot sur votre serveur Discord, suivez les étapes suivantes :
  
 ## étapes
-1. [mise en place du serveur](server_create)
-2. [creation bot discord](bot_create)
-3. [deploiement](code_deploy)
-   - [fork du release sur github]()
-   - [creation compte heroku]()
-   - [deploiement]()
+1. [Mise en place du serveur](server_create)
+2. [Création bot Discord](bot_create)
+3. [Fork de la release sur Github]()
+4. [Creation d'un compte Heroku]()
+5. [Déploiement]()
