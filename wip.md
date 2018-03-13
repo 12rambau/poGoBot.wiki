@@ -1,3 +1,3 @@
 # W.I.P
 
-cette fonctionnalité n'est pas prête je ne peux pas me permettre de la publier
+Cette fonctionnalité n'est pas encore prête.
