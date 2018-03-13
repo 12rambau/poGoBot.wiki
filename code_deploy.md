@@ -1,6 +1,6 @@
 # Déploiement du code du PoGoBot
 
-Le Pogobot a besoin d'être relié à du code pour fonctionner. Nous verrons dans cette partie comment créer un compte de déploiement distant avec Heroku et copier le code depuis un repository Github.
+Le PoGoBot a besoin d'être relié à du code pour fonctionner. Nous verrons dans cette partie comment créer un compte de déploiement distant avec Heroku et copier le code depuis un repository Github.
 
 ## Github
 
