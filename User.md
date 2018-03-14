@@ -16,10 +16,19 @@ Vous recevrez les privilèges définis pour votre équipe, *notamment l'accès a
 
 > :warning: Si vous changez de team, vous serez sans équipe pendant 1h et l'administrateur en sera informé par mail. Ne vous faite pas bannir pour rien :wink:
 
-## Renseigner mon niveau
-Il est recommandé de mettre votre pseudo sous la forme **[pseudo] ([level])**.  
+## changer mon pseudo 
+
+pour pouvoir être réutilisé votre pseudo et niveau doivent être écrit de manière normalisée. nous avons donc décidé d'interdir la modification des pseudo directement par les utilisateurs. vous devrez passer par le salon **#accueil**.  
+
+### Renseigner mon niveau 
 Dans le salon **#accueil**, tapez la commande :<br>
 **`!lvl [numero]`** 
+
+### Renseigner mon pseudo 
+Dans le salon **#accueil**, tapez la commande :<br>
+**`!nick [mon_pseudo]`** 
+
+> :warning: les pseudo n'acceptent pas les espaces
 
 ***
 [Allez à gestion_raids](raid)/[revenir à home](home)
