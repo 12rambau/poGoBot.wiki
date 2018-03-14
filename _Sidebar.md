@@ -3,3 +3,6 @@
   - [membre](user)
   - [raid](raid)
 - [admin](admin)
+  - [Mise en place du serveur](server_create#creation-du-serveur-discord)    
+  - [Création bot Discord](bot_create)   
+  - [Déploiement](code_deploy)   
