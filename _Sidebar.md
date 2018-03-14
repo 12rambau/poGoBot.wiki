@@ -3,4 +3,3 @@
   - [membre](user)
   - [raid](raid)
 - [wiki admin](admin)
-- [WIP](wip)
