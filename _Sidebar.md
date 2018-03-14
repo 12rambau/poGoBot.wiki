@@ -1,5 +1,5 @@
 - [home](home)
-- [wiki utilisateur](user)
+- [utilisateur](user)
   - [membre](user)
   - [raid](raid)
-- [wiki admin](admin)
+- [admin](admin)
