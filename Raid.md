@@ -2,7 +2,7 @@
 
 Le PoGoBot est un bot Python à destination d'une communauté de joueurs de Pokémon Go pour faciliter l'organisation des raids sur un serveur Discord. <br>
 Le pilotage se fait par le biais de commandes à taper directement dans les salons du Discord.  
-> :warning: Toutes les commandes doivent commencer par un ! et ne doivent pas comporter de majuscules.
+> :warning: Toutes les commandes doivent commencer par un !
 
 [Retour home](home)/[Retour gestion_membres](user)
 
@@ -16,6 +16,8 @@ Le bot va générer un nouveau salon **#[id]\_[pokemonName]\_[nbParticipants]** 
 
 ![add_raid](add_raid.png)
 
+> :warning: Toutes les messages tapés dans le salon **#raid** seront supprimés par le bot pour préserver la lisibilité
+ 
 ### Si l’œuf n'a pas encore éclos
 
 Dans le salon **#raid**, tapez la commande :<br>
@@ -25,7 +27,7 @@ Le bot va générer un nouveau salon **#[id]\_[pokemonName]\_[nbParticipants]** 
 
 ![add_egg](add_egg.png)
 
-> :warning: La personne qui crée le raid se voit attribué le rôle de capitaine et bénéficiera de privilèges particuliers.
+> La personne qui crée le raid se voit attribué le rôle de capitaine et bénéficiera de privilèges particuliers.
 
 Une fois l’œuf éclos, dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]** et tapez la commande :<br>
 **`!edit [pokeName]`**    
@@ -45,7 +47,7 @@ ou * réagir avec l'emoji par défaut (👌)
 ## Ajouter une autre personne
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
-**`!dispo @[nom]`**
+**`!in @[nom]`**
 
 > :warning: Cette commande reste apparente pour permettre à la personne concernée de voir qui l'a ajouté. Si cette personne ne fait pas partie des membres du serveur Discord, faites une nouvelle fois la commande !in. 
 
@@ -60,17 +62,17 @@ ou * retirer l'emoji par défaut (👌)
 ## Retirer une autre personne
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
-**`!plus dispo @[surnon/nom]`**. 
+**`!out @[surnon/nom]`**. 
 
-> :warning: Si cette personne ne fait pas partie des membres du serveur Discord, faites la commande !out. 
+> Si cette personne ne fait pas partie des membres du serveur Discord, faites la commande !out. 
 
 ## Décider de l'heure de lancement
 
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!launch [hh:mm]`**
 
-> :warning: Merci de ne pas abuser de cette commande et d'attendre le consensus du plus grand nombre. 
-> :warning: L'heure de lancement doit être cohérente par rapport à la fin du raid.
+> :warning: Merci de ne pas abuser de cette commande et d'attendre le consensus du plus grand nombre.   
+> L'heure de lancement doit être cohérente par rapport à la fin du raid.
 
 Avant                          | Après   
 ------------------------------ | ----------------   
@@ -79,6 +81,6 @@ Avant                          | Après
 ## Annuler un raid
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!abort`**<br>
-
+> seul le capitaine du raid a la permission d'executer cette commande  
 ***
 [Retour home](home)/[Retour gestion_membres](user)  
