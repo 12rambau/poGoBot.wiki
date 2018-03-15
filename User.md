@@ -21,11 +21,11 @@ Vous recevrez les privilèges définis pour votre équipe, *notamment l'accès a
 pour pouvoir être réutilisé votre pseudo et niveau doivent être écrit de manière normalisée. nous avons donc décidé d'interdir la modification des pseudo directement par les utilisateurs. vous devrez passer par le salon **#accueil**.  
 
 ### Renseigner mon niveau 
-Dans le salon **#accueil**, tapez la commande :<br>
+Dans n'importe quel salon sauf **#raid**, tapez la commande :<br>
 **`!lvl [numero]`** 
 
 ### Renseigner mon pseudo 
-Dans le salon **#accueil**, tapez la commande :<br>
+Dans n'importe quel salon sauf **#raid**, tapez la commande :<br>
 **`!nick [mon_pseudo]`** 
 
 > :warning: les pseudo n'acceptent pas les espaces
