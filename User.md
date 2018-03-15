@@ -16,7 +16,7 @@ Vous recevrez les privilèges définis pour votre équipe, *notamment l'accès a
 
 > :warning: Si vous changez de team, vous serez sans équipe pendant 1h et l'administrateur en sera informé par mail. Ne vous faite pas bannir pour rien :wink:
 
-## changer mon pseudo 
+## Changer mon pseudo 
 
 pour pouvoir être réutilisé votre pseudo et niveau doivent être écrit de manière normalisée. nous avons donc décidé d'interdir la modification des pseudo directement par les utilisateurs. vous devrez passer par le salon **#accueil**.  
 
