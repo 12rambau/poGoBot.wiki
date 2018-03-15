@@ -8,4 +8,4 @@ Pour installer le bot sur le serveur Discord (admin) : [wiki_admin](admin)
 
 Nous ne bénéficions pour l'instant pas de collaborateurs étrangers. Si un développeur se montre intéresse, qu'il n’hésite pas à me contacter via la section [issues](https://github.com/12rambau/poGoBot/issues).
 
-> on oublie pas la très classique commande **`!help`** pour avoir un aperçu des commandes du bot
+> on oublie pas la très classique commande **`@[le_nom_du_bot]`** pour avoir un aperçu des commandes du bot
