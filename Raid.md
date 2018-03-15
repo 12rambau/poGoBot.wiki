@@ -78,9 +78,17 @@ Avant                          | Après
 ------------------------------ | ----------------   
 ![before_launch](before_launch.png)|![after_launch](after_launch.png)
 
-## Annuler un raid
+## privileges du capitaine 
+> seul le capitaine du raid a la permission d'executer ces commandes
+### Annuler un raid
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!abort`**<br>
-> seul le capitaine du raid a la permission d'executer cette commande  
+
+### changer de capitaine
+Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
+**`!chef @[user]`**<br>
+
+`user`deviendra le nouveau capitaine du raid. Cette rescision est irrevocable. 
+
 ***
 [Retour home](home)/[Retour gestion_membres](user)  
