@@ -84,11 +84,11 @@ Avant                          | Après
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!abort`**<br>
 
-### changer de capitaine
+### Changer d'organisateur
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!chef @[user]`**<br>
 
-`user`deviendra le nouveau capitaine du raid. Cette rescision est irrevocable. 
+`user` deviendra le nouveau chef du raid. Cette décision est irrévocable. 
 
 ***
 [Retour home](home)/[Retour gestion_membres](user)  
