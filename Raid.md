@@ -78,8 +78,8 @@ Avant                          | Après
 ------------------------------ | ----------------   
 ![before_launch](before_launch.png)|![after_launch](after_launch.png)
 
-## privileges du capitaine 
-> seul le capitaine du raid a la permission d'executer ces commandes
+## Privilèges de l'organisateur 
+> Seul le chef du raid possède la permission d’exécuter ces commandes :
 ### Annuler un raid
 Dans le salon généré **#[id]\_[pokemonName]\_[nbParticipants]**, tapez la commande :<br>
 **`!abort`**<br>
