@@ -43,7 +43,7 @@ Passez ensuite à la tuile suivante et sélectionnez la branch `release` pour r�
 
 Pour le premier déploiement, utiliser le déploiement manuel mais toujours sur la branch `release`.
 ![manual_deploy](manual_deploy.png)
-Sous la fenêtre précédente va s'ouvrir une invite de commande qui va installer toutes les dépendances liées au projet et effectuer les vérifications d'usage. Si tout se passe comme prévu votre app doit être déployé. 
+Sous la fenêtre précédente va s'ouvrir une invite de commande qui va installer toutes les dépendances liées au projet et effectuer les vérifications d'usage. Si tout se passe comme prévu votre app doit être déployée. 
 Dans le cas contraire, merci de le rapporter une issue dans le projet en décrivant le bug.
 
 ## Config
@@ -57,7 +57,7 @@ Retournez dans la [liste des apps discord](https://discordapp.com/developers/app
 
 > :warning: Attention, ce token doit toujours rester secret. Sinon, vous pouvez le régénérer en cliquant sur generate new token. Il faudra ensuite le changer sur Heroku.
 
-Copier la clef et retournez dans les settings de votre app sur Heroku. Cliquez sur `reveal config var` et entrez votre token dans une variable d’environnement que vous nommerez DISCORD_TOKEN
+Copier la clé et retournez dans les settings de votre app sur Heroku. Cliquez sur `reveal config var` et entrez votre token dans une variable d’environnement que vous nommerez DISCORD_TOKEN
 ![heroku_discord_token](heroku_discord_token.png)
 
 ### Discord serveur id
@@ -66,10 +66,10 @@ Pour communiquer avec notre serveur, PoGoBot a besoin de connaître son id.
 Retourner sur [Discord](https://discordapp.com/channels/@me) et faites un clic droit sur le nom de votre salon et cliquez sur copier id.
 ![id_copy](id_copy.png)
 
-> Si vous n'obtenez pas le menu `copier l'id`, aller dans les paramètres de votre profil (tout en bas à gauche) et dans apparence activez le mode utilisateur.
+> Si vous n'obtenez pas le menu `copier l'id`, aller dans les paramètres de votre profil (tout en bas à gauche) et dans apparence activez le mode développeur.
 ![user_mode](user_mode.png)
 
-Cette clef est à rajouter comme la précédente dans une variable d’environnement : DISCORD_SERVER_ID
+Cette clé est à rajouter comme la précédente dans une variable d’environnement : DISCORD_SERVER_ID
 ![heroku_discord_server_id](heroku_discord_server_id.png)
 
 ## Lancement du serveur
